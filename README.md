@@ -3,21 +3,21 @@ Using github actions to do website monitoring for status and response time of se
 
 [![Monitor Status and Update README](https://github.com/JosiahSco/serverless-site-monitoring/actions/workflows/monitor.yaml/badge.svg)](https://github.com/JosiahSco/serverless-site-monitoring/actions/workflows/monitor.yaml)
 
-Last Status Check: 12/13/2026, 12:56:54 AM CST
+Last Status Check: 12/13/2026, 4:35:21 PM CST
 
 ## https://josiahscott.dev
 Status: 🟩UP  
-Response Time: 289ms
+Response Time: 221ms
 
 ## https://asteroidinc.josiahscott.dev
 Status: 🟩UP  
-Response Time: 413ms
+Response Time: 302ms
 
 ## https://weather.josiahscott.dev
 Status: 🟩UP  
-Response Time: 321ms
+Response Time: 313ms
 
 ## https://typing.josiahscott.dev
 Status: 🟩UP  
-Response Time: 229ms
+Response Time: 424ms
 
